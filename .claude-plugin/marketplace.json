@@ -1,0 +1,15 @@
+{
+  "name": "keyword-research-skill",
+  "description": "Keyword research for AI assistants: Google search volume, CPC and long-tail keywords.",
+  "owner": {
+    "name": "Aitor Sánchez",
+    "url": "https://github.com/aitorsm"
+  },
+  "plugins": [
+    {
+      "name": "keyword-research",
+      "source": "./",
+      "description": "Google search volume, CPC, trend, related keywords and long-tail questions for keyword research, through two pay-per-result Apify Actors."
+    }
+  ]
+}

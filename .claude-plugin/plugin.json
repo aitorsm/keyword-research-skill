@@ -1,0 +1,10 @@
+{
+  "name": "keyword-research",
+  "description": "Google search volume, CPC, trend, related keywords and long-tail questions for keyword research, through two pay-per-result Apify Actors.",
+  "version": "1.0.0",
+  "author": { "name": "Aitor Sánchez", "url": "https://github.com/aitorsm" },
+  "homepage": "https://github.com/aitorsm/keyword-research-skill",
+  "repository": "https://github.com/aitorsm/keyword-research-skill",
+  "license": "MIT",
+  "keywords": ["seo", "keyword-research", "search-volume", "cpc", "apify"]
+}
