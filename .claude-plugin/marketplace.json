@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "keyword-research",
-      "source": "./",
+      "source": "./plugin",
       "description": "Google search volume, CPC, trend, related keywords and long-tail questions for keyword research, through two pay-per-result Apify Actors."
     }
   ]
